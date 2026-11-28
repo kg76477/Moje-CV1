@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moje CV - Kamil Grzegorczyk</title>
+</head>
+<body>
+
+    <main>
+        <h1>Kamil Grzegorczyk</h1>
+
+        <p>
+            Jestem osobą ambitną, kreatywną i chętną do nauki.
+            Interesuję się informatyką oraz tworzeniem stron internetowych.
+        </p>
+
+        <section>
+            <h2>Wykształcenie</h2>
+            <ul>
+                <li>Technikum Informatyczne – 2022–2026</li>
+                <li>Podstawy programowania i obsługi komputera</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Doświadczenie</h2>
+            <ul>
+                <li>Tworzenie prostych stron internetowych</li>
+                <li>Praca z dokumentami i arkuszami kalkulacyjnymi</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Umiejętności</h2>
+            <ul>
+                <li>HTML5</li>
+                <li>Podstawy CSS</li>
+                <li>Git i GitHub</li>
+                <li>Obsługa komputera</li>
+                <li>Praca w zespole</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Zainteresowania</h2>
+            <p>
+                Informatyka, nowe technologie, gry komputerowe
+                oraz sport.
+            </p>
+        </section>
+
+        <section>
+            <h2>Kontakt</h2>
+            <p>
+                GitHub:
+                <a href="https://github.com/" target="_blank">
+                    Mój profil GitHub
+                </a>
+            </p>
+        </section>
+
+    </main>
+
+</body>
+</html>
